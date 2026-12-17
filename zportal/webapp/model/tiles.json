@@ -1,0 +1,64 @@
+{
+"blocks": [
+    {
+        "title": "Recursos humanos",
+        "icon": "sap-icon://people-connected",
+        "apps": [
+            { "text": "Recursos e Consultores", "semanticObject": "ZTshResource", "action": "manage" },
+            { "text": "Usuários", "semanticObject": "ZTshUser", "action": "manage" },
+            { "text": "Alocações de Recursos", "semanticObject": "ZTshAllocation", "action": "manage" }
+        ]
+    },
+    {
+        "title": "Clientes",
+        "icon": "sap-icon://building",
+        "apps": [
+            { "text": "Empresas e Clientes", "semanticObject": "ZTshCompany", "action": "manage" }
+        ]
+    },
+    {
+        "title": "Fornecedores e consultorias",
+        "icon": "sap-icon://group",
+        "apps": [
+            { "text": "Parceiros e Consultorias", "semanticObject": "ZTshPartner", "action": "manage" }
+        ]
+    },
+    {
+        "title": "Projetos SAP",
+        "icon": "sap-icon://folder",
+        "apps": [
+            { "text": "Projetos SAP", "semanticObject": "ZTshProject", "action": "manage" }
+        ]
+    },
+    {
+        "title": "Demandas e tarefas",
+        "icon": "sap-icon://task",
+        "apps": [
+            { "text": "Demandas", "semanticObject": "ZTshDemand", "action": "manage" },
+            { "text": "Tarefas", "semanticObject": "ZTshTask", "action": "manage" }
+        ]
+    },
+    {
+        "title": "Atividades",
+        "icon": "sap-icon://activity-items",
+        "apps": [
+            { "text": "Catálogo de Atividades", "semanticObject": "ZTshActivity", "action": "manage" },
+            { "text": "Atividades das Tarefas", "semanticObject": "ZTshTaskActivity", "action": "manage" }
+        ]
+    },
+    {
+        "title": "Apontamento de horas",
+        "icon": "sap-icon://history",
+        "apps": [
+            { "text": "Apontamento de Horas", "semanticObject": "ZTshTimesheet", "action": "manage" }
+        ]
+    },
+    {
+        "title": "Aprovações",
+        "icon": "sap-icon://approvals",
+        "apps": [
+            { "text": "Aprovações", "semanticObject": "ZTshApproval", "action": "manage" }
+        ]
+    }
+    ]
+}

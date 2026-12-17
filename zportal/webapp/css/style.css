@@ -1,0 +1,34 @@
+.ztshPortal {
+    padding: 1.5rem 1rem 2rem;
+}
+
+.ztshBanner {
+    width: 100%;
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 1.25rem 1rem;
+    border-radius: 1rem;
+    background: var(--sapBrandColor);
+    color: var(--sapContent_ContrastTextColor);
+    text-align: center;
+}
+
+.ztshBanner .sapMTitle,
+.ztshBanner .sapMText {
+    color: inherit;
+}
+
+.ztshArrow {
+    margin: 0.75rem 0;
+    color: var(--sapContent_IconColor);
+}
+
+.ztshGrid {
+    width: 100%;
+    max-width: 60rem;
+    gap: 0.75rem;
+}
+
+.ztshTile {
+    margin: 0.25rem;
+}
