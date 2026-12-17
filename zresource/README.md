@@ -1,0 +1,42 @@
+## Application Details
+|               |
+| ------------- |
+|**Generation Date and Time**<br>Thu Dec 10 2026 16:04:38 GMT-0300 (Brasilia Standard Time)|
+|**App Generator**<br>SAP Fiori Application Generator|
+|**App Generator Version**<br>1.34.0|
+|**Generation Platform**<br>Visual Studio Code|
+|**Template Used**<br>List Report Page V4|
+|**Service Type**<br>OData URL|
+|**Service URL**<br>https://ndc-s4hana.opus-idc.com.br:8100/sap/opu/odata4/sap/zui_tsh_timesheet_04_v3/srvd/sap/zsd_tsh_timesheet/0001/|
+|**Module Name**<br>zresource|
+|**Application Title**<br>Recursos|
+|**Namespace**<br>ztsh|
+|**UI5 Theme**<br>sap_horizon|
+|**UI5 Version**<br>1.114.0|
+|**Enable TypeScript**<br>False|
+|**Add Eslint configuration**<br>True, see https://www.npmjs.com/package/@sap-ux/eslint-plugin-fiori-tools#rules for the eslint rules.|
+|**Main Entity**<br>Resource|
+
+## zresource
+
+App de Recursos.
+
+### Starting the generated app
+
+-   This app has been generated using the SAP Fiori tools - App Generator, as part of the SAP Fiori tools suite.  To launch the generated application, run the following from the generated application root folder:
+
+```
+    npm start
+```
+
+- It is also possible to run the application using mock data that reflects the OData Service URL supplied during application generation.  In order to run the application with Mock Data, run the following from the generated app root folder:
+
+```
+    npm run start-mock
+```
+
+#### Pre-requisites:
+
+1. Active NodeJS LTS (Long Term Support) version and associated supported NPM version.  (See https://nodejs.org)
+
+

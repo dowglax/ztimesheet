@@ -1,0 +1,28 @@
+{
+  "generationParameters": {
+    "generationDate": "Thu Dec 10 2026 16:11:02 GMT-0300 (Brasilia Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "OData URL",
+    "metadataFilename": "",
+    "serviceUrl": "https://ndc-s4hana.opus-idc.com.br:8100/sap/opu/odata4/sap/zui_tsh_timesheet_04_v3/srvd/sap/zsd_tsh_timesheet/0001/",
+    "appName": "zaccessaccounts",
+    "appTitle": "Contas de Acesso",
+    "appDescription": "App de contas de acesso",
+    "appNamespace": "ztsh",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.114.0",
+    "enableEslint": true,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.34.0",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "AccessAccount"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}

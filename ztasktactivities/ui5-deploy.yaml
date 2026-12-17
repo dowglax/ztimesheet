@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.json
+
+specVersion: "4.0"
+metadata:
+  name: ztsh.ztasktactivities
+type: application
+builder:
+  resources:
+    excludes:
+      - /test/**
+      - /localService/**
+  customTasks:
+    - name: deploy-to-abap
+      afterTask: generateCachebusterInfo
+      configuration:
+        target:
+          url: https://ndc-s4hana.opus-idc.com.br:8100/
+          client: '250'
+        app:
+          name: ZTSH_TACT
+          description: App Task Activities
+          package: ZPKG_HR_TIME
+          transport: S4HK914406
+        exclude:
+          - /test/
+          - /localService/
