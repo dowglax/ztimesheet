@@ -10,7 +10,7 @@
         ]
     },
     {
-        "title": "Clientes",
+        "title": "Empresas e Clientes",
         "icon": "sap-icon://building",
         "apps": [
             { "text": "Empresas e Clientes", "semanticObject": "ZTshCompany", "action": "manage" }
