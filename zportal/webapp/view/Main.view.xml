@@ -5,7 +5,7 @@
     xmlns="sap.m"
     displayBlock="true">
     <Page showHeader="false" enableScrolling="true">
-        <!-- <VBox class="ztshPortal" alignItems="Center">
+        <VBox class="ztshPortal" alignItems="Center">
             <VBox class="ztshBanner" alignItems="Center">
                 <Title text="{i18n>portalTitle}" titleStyle="H3" />
                 <Text text="{i18n>portalSubtitle}" />
@@ -22,8 +22,6 @@
                     </TileContent>
                 </GenericTile>
             </FlexBox>
-        </VBox> -->
-        <Title text="TESTE VIEW MAIN" />
-            <Button press=".onButtonPress" text="Teste Botão"/>
+        </VBox>
     </Page>
 </mvc:View>
