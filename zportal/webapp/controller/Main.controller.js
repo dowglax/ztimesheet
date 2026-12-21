@@ -1,12 +1,25 @@
 sap.ui.define([
     "sap/ui/core/mvc/Controller",
+    "sap/ui/model/json/JSONModel",
     "sap/m/ActionSheet",
     "sap/m/Button",
     "sap/m/MessageToast"
-], function (Controller, ActionSheet, Button, MessageToast) {
+], function (Controller, JSONModel, ActionSheet, Button, MessageToast) {
     "use strict";
 
     return Controller.extend("ztsh.zportal.controller.Main", {
+
+        onInit: function () {
+            this.getView().setModel(new JSONModel({ admin: false }), "view");
+        },
+
+        onAdminPress: function () {
+            this.getView().getModel("view").setProperty("/admin", true);
+        },
+
+        onBackPress: function () {
+            this.getView().getModel("view").setProperty("/admin", false);
+        },
 
         onBlockPress: function (oEvent) {
             var oTile = oEvent.getSource();

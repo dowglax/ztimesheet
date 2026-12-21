@@ -12,17 +12,52 @@
                 <Text text="{i18n>portalSubtitle}" />
             </VBox>
             <core:Icon src="sap-icon://arrow-bottom" class="ztshArrow" />
-            <FlexBox class="ztshGrid" wrap="Wrap" justifyContent="Center" items="{tiles>/blocks}">
-                <GenericTile
-                    class="ztshTile"
-                    frameType="TwoByOne"
-                    header="{tiles>title}"
-                    press=".onBlockPress">
-                    <TileContent>
-                        <ImageContent src="{tiles>icon}" />
-                    </TileContent>
-                </GenericTile>
-            </FlexBox>
+
+            <!-- Grade principal -->
+            <VBox visible="{= !${view>/admin} }" alignItems="Center" width="100%">
+                <FlexBox class="ztshGrid" wrap="Wrap" justifyContent="Center" items="{tiles>/blocks}">
+                    <GenericTile
+                        class="ztshTile"
+                        frameType="TwoByOne"
+                        header="{tiles>title}"
+                        press=".onBlockPress">
+                        <TileContent>
+                            <ImageContent src="{tiles>icon}" />
+                        </TileContent>
+                    </GenericTile>
+                </FlexBox>
+
+                <Button
+                    class="ztshAdminBtn"
+                    type="Attention"
+                    icon="sap-icon://action-settings"
+                    text="{i18n>adminButton}"
+                    press=".onAdminPress" />
+            </VBox>
+
+            <!-- Zona administrativa -->
+            <VBox visible="{view>/admin}" alignItems="Center" width="100%">
+                <HBox class="ztshAdminHeader" alignItems="Center" justifyContent="Center">
+                    <Button
+                        icon="sap-icon://nav-back"
+                        text="{i18n>adminBack}"
+                        press=".onBackPress" />
+                    <core:Icon src="sap-icon://action-settings" class="ztshAdminIcon" />
+                    <Title text="{i18n>adminTitle}" titleStyle="H4" />
+                </HBox>
+
+                <FlexBox class="ztshGridAdmin" wrap="Wrap" justifyContent="Center" items="{tiles>/adminBlocks}">
+                    <GenericTile
+                        class="ztshTile"
+                        frameType="TwoByOne"
+                        header="{tiles>title}"
+                        press=".onBlockPress">
+                        <TileContent>
+                            <ImageContent src="{tiles>icon}" />
+                        </TileContent>
+                    </GenericTile>
+                </FlexBox>
+            </VBox>
         </VBox>
     </Page>
 </mvc:View>
