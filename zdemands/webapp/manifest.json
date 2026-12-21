@@ -113,6 +113,7 @@
             "settings": {
               "contextPath": "/Demand",
               "variantManagement": "Page",
+              "initialLoad": "Enabled",
               "navigation": {
                 "Demand": {
                   "detail": {

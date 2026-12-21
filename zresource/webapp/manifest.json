@@ -113,6 +113,7 @@
             "settings": {
               "contextPath": "/Resource",
               "variantManagement": "Page",
+              "initialLoad": "Enabled",
               "navigation": {
                 "Resource": {
                   "detail": {

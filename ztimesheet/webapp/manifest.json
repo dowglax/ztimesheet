@@ -118,6 +118,7 @@
             "settings": {
               "contextPath": "/TimeSheetHeader",
               "variantManagement": "Page",
+              "initialLoad": "Enabled",
               "navigation": {
                 "TimeSheetHeader": {
                   "detail": {

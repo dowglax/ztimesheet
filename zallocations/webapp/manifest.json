@@ -113,6 +113,7 @@
             "settings": {
               "contextPath": "/Allocation",
               "variantManagement": "Page",
+              "initialLoad": "Enabled",
               "navigation": {
                 "Allocation": {
                   "detail": {

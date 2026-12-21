@@ -118,7 +118,7 @@
             "settings": {
               "contextPath": "/TimeSheetHeader",
               "variantManagement": "Page",
-              "initialLoad": true,
+              "initialLoad": "Enabled",
               "defaultVariant": "ApprovalPending",
               "navigation": {
                 "TimeSheetHeader": {

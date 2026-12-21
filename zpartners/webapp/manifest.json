@@ -113,6 +113,7 @@
             "settings": {
               "contextPath": "/Partner",
               "variantManagement": "Page",
+              "initialLoad": "Enabled",
               "navigation": {
                 "Partner": {
                   "detail": {

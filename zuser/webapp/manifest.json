@@ -113,6 +113,7 @@
             "settings": {
               "contextPath": "/User",
               "variantManagement": "Page",
+              "initialLoad": "Enabled",
               "navigation": {
                 "User": {
                   "detail": {

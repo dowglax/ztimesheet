@@ -113,6 +113,7 @@
             "settings": {
               "contextPath": "/Organization",
               "variantManagement": "Page",
+              "initialLoad": "Enabled",
               "navigation": {
                 "Organization": {
                   "detail": {

@@ -113,6 +113,7 @@
             "settings": {
               "contextPath": "/Task",
               "variantManagement": "Page",
+              "initialLoad": "Enabled",
               "navigation": {
                 "Task": {
                   "detail": {

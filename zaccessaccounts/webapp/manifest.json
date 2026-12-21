@@ -113,6 +113,7 @@
             "settings": {
               "contextPath": "/AccessAccount",
               "variantManagement": "Page",
+              "initialLoad": "Enabled",
               "navigation": {
                 "AccessAccount": {
                   "detail": {
